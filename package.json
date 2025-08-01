@@ -1,0 +1,30 @@
+{
+  "name": "growable-news-processor",
+  "version": "1.0.0",
+  "description": "News processing service for Growable app",
+  "main": "news-processor.js",
+  "scripts": {
+    "start": "node news-processor.js",
+    "dev": "nodemon news-processor.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "openai": "^4.20.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "news",
+    "finance",
+    "education",
+    "ai"
+  ],
+  "author": "Growable Team",
+  "license": "MIT"
+} 
